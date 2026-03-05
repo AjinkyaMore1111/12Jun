@@ -3,11 +3,13 @@
 <suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Default test(failed)">
     <classes>
-      <class name="ExtentPlusItest.ExtentListerner.MainTestClass">
+      <class name="ExtentPlusItest.ExtentListerner.LoginTest">
         <methods>
-          <include name="TestData1"/>
+          <include name="Teardown"/>
+          <include name="setup"/>
+          <include name="VerifyLogin"/>
         </methods>
-      </class> <!-- ExtentPlusItest.ExtentListerner.MainTestClass -->
+      </class> <!-- ExtentPlusItest.ExtentListerner.LoginTest -->
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->

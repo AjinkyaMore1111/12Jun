@@ -19,6 +19,7 @@ public class MyListener implements ITestListener {
 	   @Override
 	    public void onTestStart(ITestResult result) {
 	        test = extent.createTest(result.getName());
+	        test=extent.createTest(result.getName());
 	     
 	        
 	    }

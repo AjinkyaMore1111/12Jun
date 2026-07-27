@@ -2,6 +2,7 @@ package ExtentPlusItest.ExtentListerner;
 
 
 
+import org.testng.ITestContext;
 import org.testng.ITestListener;
 import org.testng.ITestResult;
 
@@ -13,7 +14,7 @@ public class MyListener implements ITestListener {
 	
 	
 	
-	 ExtentReports extent = ExtentManager.getExtentReport();
+	 ExtentReports extent = ExtentManager.getextentReports();
 	    ExtentTest test;
 
 	   @Override

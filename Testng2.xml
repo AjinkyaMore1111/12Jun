@@ -1,0 +1,16 @@
+
+
+
+<suite name="Sanity">
+<test name="Sanity">
+<groups>
+<run>
+<include name="Sanity"/>
+</run>
+</groups>
+<classes>
+<class name="Scrolldown.Practice"/>
+</classes>
+
+</test>
+</suite>	

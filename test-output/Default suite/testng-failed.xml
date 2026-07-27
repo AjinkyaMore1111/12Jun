@@ -3,11 +3,11 @@
 <suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Default test(failed)">
     <classes>
-      <class name="SeleniumTest.SeleniumPractice">
+      <class name="ExtentPlusItest.ExtentListerner.Pracrice2">
         <methods>
-          <include name="TestData"/>
+          <include name="Login"/>
         </methods>
-      </class> <!-- SeleniumTest.SeleniumPractice -->
+      </class> <!-- ExtentPlusItest.ExtentListerner.Pracrice2 -->
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->
